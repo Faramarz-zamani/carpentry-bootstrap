@@ -1,0 +1,29 @@
+main .container-fluid span {
+  display: block;
+}
+#item1 {
+  order: 2;
+}
+
+#item2 {
+  order: 1;
+}
+
+#holz {display: none;
+}
+
+
+
+section #info {
+  height: 520px;
+}
+
+section #info .row #info1 {
+  margin: 20px;
+}
+
+footer {
+  
+  height: 870px;
+ 
+}
